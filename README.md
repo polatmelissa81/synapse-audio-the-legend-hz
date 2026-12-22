@@ -62,3 +62,4 @@ Learn the ladder filter before anything else. Adopt one habit from day one: leav
 Synapse Audio and The Legend Hz are trademarks of their respective owner. This page is an independent write-up and is not affiliated with Synapse Audio. Product behavior may change between versions.
 
 <!-- m:c20865dcbf -->
+
